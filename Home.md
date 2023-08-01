@@ -12,6 +12,8 @@ If you are new to the Orcasound UX Team, check out these important onboarding re
 [UX Resources](https://github.com/orcasound/product/wiki/2.-UX-Resources)<p>
 If you need resources to run UX Research, Design, or any other UX discipline, check here for needed resources. If a resource you need is not available, and you are unable to provide it yourself, fill out [this form](link) to request assistance.
 
+***
+
 # About Orcasound and the UX Team
 The Orcasound UX Team was formed during the spring of 2020. It has since scaled from a passionate single team of rotating 8-12 volunteers to multiple siloed project teams. The unique opportunity to help both bring a user-focused approach to designing web pages and web-apps for marine conservation and allow early career UXers learn and grow professionally is the foundation of the UX Team. 
 
