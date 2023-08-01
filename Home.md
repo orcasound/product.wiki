@@ -4,7 +4,7 @@ This is the space where you can access documentation for the Orcasound UX Team o
 
 ***
 
-[1. Onboarding Resources](https://github.com/orcasound/product/wiki/1.-Onboarding)<p>
+[1. Orcasound UX Team Onboarding](https://github.com/orcasound/product/wiki/1.-Onboarding)<p>
 If you are new to the Orcasound UX Team, check out these important onboarding resources. You’ll be able to check out the different project, department, and leadership teams you could join.
 
 ***
