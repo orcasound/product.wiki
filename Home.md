@@ -17,7 +17,7 @@ Since you can’t be paid to do UX work for Orcasound, use your experience to le
 
 ## Onboarding and UX Resources
 
-This is the space where you can access documentation for the Orcasound UX Team onboarding as well as UX and Product resources. Please see below for links to the resources that you are looking for:
+Here you can access documentation for the Orcasound UX Team onboarding as well as UX and Product resources. Please see below for links to the resources that you are looking for:
 
 ***
 
