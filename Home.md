@@ -28,5 +28,5 @@ If you are new to the Orcasound UX Team, check out these important onboarding re
 ***
 
 ### Product and UX Resources
-[2. UX and Product Resources](https://github.com/orcasound/product/wiki/2.-UX-Resources)<p>
+[2. Product and UX Resources](https://github.com/orcasound/product/wiki/2.-UX-Resources)<p>
 If you need resources to run Product Management, UX Research, Design, or any other UX discipline, check here. If a resource you need is not available, and you are unable to provide it yourself, reach out to a member of UX leadership.
