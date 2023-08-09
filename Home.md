@@ -15,18 +15,18 @@ Since you can’t be paid to do UX work for Orcasound, use your experience to le
 
 ***
 
-## UX Team Onboarding, Product, and UX Resources
+# UX Team Onboarding, Product, and UX Resources
 
 Here you can access documentation for the Orcasound UX Team onboarding as well as UX and Product resources. Please see below for links to the resources that you are looking for:
 
 ***
 
-### UX Team Onboarding Resources
+## UX Team Onboarding Resources
 [1. Orcasound UX Team Onboarding](https://github.com/orcasound/product/wiki/1.-Orcasound-UX-Team-Onboarding)<p>
 If you are new to the Orcasound UX Team, check out these important onboarding resources. You’ll be able to check out the different project, department, and leadership teams you could join.
 
 ***
 
-### Product and UX Resources
+## Product and UX Resources
 [2. Product and UX Resources](https://github.com/orcasound/product/wiki/2.-UX-Resources)<p>
 If you need resources to run Product Management, UX Research, Design, or any other UX discipline, check here. If a resource you need is not available, and you are unable to provide it yourself, please [create an issue](https://github.com/orgs/orcasound/projects/17) and a member of UX leadership will reach out to you.
